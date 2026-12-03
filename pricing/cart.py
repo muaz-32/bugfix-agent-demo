@@ -24,7 +24,7 @@ class LineItem:
 
 def bulk_discount_rate(quantity: int) -> float:
     for min_qty, rate in BULK_TIERS:
-        if quantity > min_qty:
+        if quantity >= min_qty:
             return rate
     return 0.0
 
